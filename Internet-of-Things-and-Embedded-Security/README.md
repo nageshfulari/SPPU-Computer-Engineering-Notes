@@ -8,6 +8,8 @@ SPPU Computer Engineering – exam-oriented study material for the supplied syll
   - [Unit III – Complete Answers](Unit-III/Complete-Answers.md)
 - [Unit IV – Cryptographic Fundamentals for IoT Security Engineering](Unit-IV/README.md)
   - [Unit IV – Complete Answers](Unit-IV/Complete-Answers.md)
+- [Unit V – Identity and Access Management Solutions for IoT](Unit-V/README.md)
+  - [Unit V – Complete Answers](Unit-V/Complete-Answers.md)
 
 ## Coverage Note
 
