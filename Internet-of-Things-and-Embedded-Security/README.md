@@ -6,6 +6,8 @@ SPPU Computer Engineering – exam-oriented study material for the supplied syll
 
 - [Unit III – The IoT Security Lifecycle](Unit-III/README.md)
   - [Unit III – Complete Answers](Unit-III/Complete-Answers.md)
+- [Unit IV – Cryptographic Fundamentals for IoT Security Engineering](Unit-IV/README.md)
+  - [Unit IV – Complete Answers](Unit-IV/Complete-Answers.md)
 
 ## Coverage Note
 
