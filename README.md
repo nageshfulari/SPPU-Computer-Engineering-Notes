@@ -78,3 +78,11 @@ The current Blockchain Technology workspace covers Units III–VI, for which syl
 - [Unit VI – Quick Revision](Software-Testing-and-Quality-Assurance/Unit-VI/Unit-VI-Quick-Revision.md)
 - [Unit VI – Question Bank](Software-Testing-and-Quality-Assurance/Unit-VI/Unit-VI-Question-Bank.md)
 - [Unit VI – PYQ Analysis](Software-Testing-and-Quality-Assurance/Unit-VI/Unit-VI-PYQ-Analysis.md)
+
+## Internet of Things and Embedded Security (410401)
+
+- [Subject overview](Internet-of-Things-and-Embedded-Security/README.md)
+- [Unit III – The IoT Security Lifecycle](Internet-of-Things-and-Embedded-Security/Unit-III/README.md)
+- [Unit III – Complete Answers](Internet-of-Things-and-Embedded-Security/Unit-III/Complete-Answers.md)
+- [Unit IV – Cryptographic Fundamentals for IoT Security Engineering](Internet-of-Things-and-Embedded-Security/Unit-IV/README.md)
+- [Unit IV – Complete Answers](Internet-of-Things-and-Embedded-Security/Unit-IV/Complete-Answers.md)
