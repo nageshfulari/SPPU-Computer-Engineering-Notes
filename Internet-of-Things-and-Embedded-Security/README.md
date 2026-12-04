@@ -19,3 +19,6 @@ The current preparation material covers Units III–VI, based on the syllabus an
 - Answer length appropriate to the marks.
 - Clear headings, numbered points, comparison tables and hand-drawable diagrams where useful.
 - PYQ frequency is treated as a preparation indicator, not a guarantee of future examination questions.
+
+- [Unit VI – Identity Management Models](Unit-VI/README.md)
+  - [Unit VI – Complete Answers](Unit-VI/Complete-Answers.md)
