@@ -86,3 +86,6 @@ The current Blockchain Technology workspace covers Units III–VI, for which syl
 - [Unit III – Complete Answers](Internet-of-Things-and-Embedded-Security/Unit-III/Complete-Answers.md)
 - [Unit IV – Cryptographic Fundamentals for IoT Security Engineering](Internet-of-Things-and-Embedded-Security/Unit-IV/README.md)
 - [Unit IV – Complete Answers](Internet-of-Things-and-Embedded-Security/Unit-IV/Complete-Answers.md)
+
+- [Unit VI – Identity Management Models](Internet-of-Things-and-Embedded-Security/Unit-VI/README.md)
+- [Unit VI – Complete Answers](Internet-of-Things-and-Embedded-Security/Unit-VI/Complete-Answers.md)
